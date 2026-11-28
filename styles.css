@@ -1370,7 +1370,7 @@ img { display: block; max-width: 100%; }
 .contact-channels {
   margin: 80px auto 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1px;
   background: var(--line);
   border: 1px solid var(--line);
@@ -1379,7 +1379,7 @@ img { display: block; max-width: 100%; }
   max-width: 980px;
 }
 @media (max-width: 760px) {
-  .contact-channels { grid-template-columns: repeat(2, 1fr); }
+  .contact-channels { grid-template-columns: 1fr; }
 }
 .channel {
   background: var(--bg);
