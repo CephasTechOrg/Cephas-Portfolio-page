@@ -53,16 +53,6 @@ const Contact = () => {
             <span className="l">GitHub</span>
             <span className="v">CephasTechOrg <ArrowUR /></span>
           </a>
-          <a
-            className="channel reveal from-br"
-            style={{ ['--reveal-delay']: '300ms' }}
-            href={links.resume}
-            target="_blank" rel="noopener noreferrer"
-            aria-label="Resume (PDF)"
-          >
-            <span className="l">Resume</span>
-            <span className="v">One-page PDF <ArrowUR /></span>
-          </a>
         </div>
       </div>
     </section>

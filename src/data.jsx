@@ -9,7 +9,6 @@ const links = {
   email:     "cephas.bonsuosei@gmail.com",
   linkedin:  "https://www.linkedin.com/in/cephas-osei-bonsu-911731326/",
   github:    "https://github.com/CephasTechOrg",
-  resume:    "public/Cephas-Osei-Bonsu-Resume.pdf",
 };
 
 /* Skills are grouped by what they are used for, and every group points
